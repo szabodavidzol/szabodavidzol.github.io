@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Önéletrajz | Szabó Dávid Honlapja</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <header id="header" class="header">
+            <h1>Szabó Dávid Honlapja</h1>
+        </header>
+         <nav class="navbar" aria-label="Fő navigáció">
+            <button type="button" class="menu-toggle" aria-label="Menü megnyitása" aria-expanded="false"
+                aria-controls="nav-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <ul id="nav-menu">
+                <li><a href="index.html">Kezdőlap</a></li>
+                <li><a href="rolam.html">Rólam</a></li>
+                <li><a href="prooktatas/prooktatas.html">Projektjeim</a></li>
+                <li class="nav-right"><a href="cv.html">Önéletrajz</a></li>
+            </ul>
+        </nav>
+        <main>
+            <div class="cv-wrapper">
+                <div class="cv-card">
+                    <!-- Bal oldali sáv: Személyes adatok, Készségek, Egyéb -->
+                    <aside class="cv-sidebar">
+                        <header class="cv-header">
+                            <h1 class="cv-name">Szabó Dávid</h1>
+                            <p class="cv-title">Webfejlesztő & IT szakember</p>
+                        </header>
+                        
+                        <div class="cv-block">
+                            <h3>Adataim</h3>
+                            <ul class="contact-list">
+                                <li>
+                                    <span class="label">Születési dátum</span>
+                                    <span class="value">1992. 03. 19.</span>
+                                </li>
+                                <li>
+                                    <span class="label">Tartózkodási hely</span>
+                                    <span class="value">Budapest XIV. ker.</span>
+                                </li>
+                                <li>
+                                    <span class="label">Email</span>
+                                    <a href="mailto:szabo.david.zol@gmail.com"
+                                        class="value link">szabo.david.zol@gmail.com</a>
+                                </li>
+                                
+                            </ul>
+                        </div>
+
+                        <div class="cv-block">
+                            <h3>Készségek</h3>
+                            <div class="skills-tags">
+                                <span class="skill-tag">HTML5 & CSS3</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">MySQL adatbázis-kezelés</span>
+                                <span class="skill-tag">Hálózattelepítés és üzemeltetés</span>
+                                <span class="skill-tag">Hardveres ismeretek</span>
+                                <span class="skill-tag">Windows rendszerek</span>
+                                <span class="skill-tag">Adminisztráció & Irodai appok</span>
+                                <span class="skill-tag">SAP alapismeret</span>
+                            </div>
+                        </div>
+
+                        <div class="cv-block">
+                            <h3>Egyéb információk</h3>
+                            <ul class="info-list">
+                                <li><strong>Jogosítvány:</strong> B kategória</li>
+                                <li><strong>Végzettség:</strong> Emelt szintű informatika érettségi</li>
+                                <li><strong>Hobbik:</strong> Webfejlesztés, Informatika, Család</li>
+                            </ul>
+                        </div>
+
+                        <div class="cv-save">
+                            <button type="button" onclick="window.print()">Mentés / Nyomtatás</button>
+                        </div>
+                    </aside>
+
+                    <!-- Jobb oldali fő tartalom: Munkatapasztalat és Oktatás -->
+                    <div class="cv-main">
+                        <section class="cv-section">
+                            <h2>Munkatapasztalat</h2>
+                            <div class="timeline">
+                                <article class="timeline-item">
+                                    <span class="timeline-date">2024. 05. – Jelenleg</span>
+                                    <h4 class="timeline-role">Raktári pozíció</h4>
+                                    <p class="timeline-company">Kensho</p>
+                                </article>
+
+                                <article class="timeline-item">
+                                    <span class="timeline-date">2024. 04. – 2024. 05.</span>
+                                    <h4 class="timeline-role">Szerviz munkatárs</h4>
+                                    <p class="timeline-company">Aqua Webáruház</p>
+                                </article>
+
+                                <article class="timeline-item">
+                                    <span class="timeline-date">2016. 01. – 2024. 03.</span>
+                                    <h4 class="timeline-role">Adminisztrátor, irodai alkalmazott</h4>
+                                    <p class="timeline-company">K&H Biztosító Zrt.</p>
+                                </article>
+
+                                <article class="timeline-item">
+                                    <span class="timeline-date">2015. 09. – 2015. 12.</span>
+                                    <h4 class="timeline-role">Áruösszekészítő</h4>
+                                    <p class="timeline-company">Metro Áruház</p>
+                                </article>
+
+                                <article class="timeline-item">
+                                    <span class="timeline-date">2015. 03. – 2015. 05.</span>
+                                    <h4 class="timeline-role">Xerox operátor</h4>
+                                    <p class="timeline-company">Xerox</p>
+                                </article>
+                            </div>
+                        </section>
+
+                        <section class="cv-section">
+                            <h2>Oktatás és képzések</h2>
+                            <div class="timeline">
+                                <article class="timeline-item">
+                                    <span class="timeline-date">2026</span>
+                                    <h4 class="timeline-role">Webfejlesztő tanfolyam</h4>
+                                    <p class="timeline-company">Prooktatás</p>
+                                </article>
+
+                                <article class="timeline-item">
+                                    <span class="timeline-date">2011 – 2013</span>
+                                    <h4 class="timeline-role">Informatikai hálózattelepítő és üzemeltető (OKJ)</h4>
+                                    <p class="timeline-company">Szily Kálmán Kéttannyelvű Műszaki Középiskola,
+                                        Szakiskola és Kollégium</p>
+                                </article>
+
+                                <article class="timeline-item">
+                                    <span class="timeline-date">2007 – 2011</span>
+                                    <h4 class="timeline-role">Középiskolai tanulmányok</h4>
+                                    <p class="timeline-company">Pataky István Fővárosi Gyakorló Híradásipari és
+                                        Informatikai Szakközépiskola</p>
+                                </article>
+
+                                <article class="timeline-item">
+                                    <span class="timeline-date">1999 – 2007</span>
+                                    <h4 class="timeline-role">Általános iskolai tanulmányok</h4>
+                                    <p class="timeline-company">Práter utcai Ének-zene Tagozatos Általános Iskola</p>
+                                </article>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+    </div>
+    <footer>
+        <p>&copy; 2026 Szabó Dávid. Minden jog fenntartva.</p>
+        <a href="#header" aria-label="Ugrás az oldal tetejére"><img src="img/up.png" alt="fel gomb" class="up-img"></a>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,300 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle at top, #5c3d28 0%, #2c1b10 75%, #1c1009 100%);
+    color: #fff8f0;
+    min-height: 100vh;
+    padding: 28px 16px;
+}
+
+h1 {
+    text-align: center;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    letter-spacing: 1px;
+    color: #f6d5a8;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.55);
+    margin-bottom: 24px;
+}
+
+.content {
+    display: flex;
+    gap: 36px;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* --- KÁVÉAUTOMATA TEST --- */
+#automata {
+    width: 340px;
+    min-height: 720px;
+    border-radius: 22px;
+    border: 4px solid #23150d;
+    background: linear-gradient(165deg, #7d5642 0%, #593b2c 55%, #3e281d 100%);
+    padding: 20px;
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.55),
+        inset 0 2px 3px rgba(255, 230, 200, 0.25);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+#banner {
+    width: 100%;
+    height: 92px;
+    background-image: url('../img/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    background-color: #2b1a10;
+    border-radius: 12px;
+    border: 2px solid #c89b6e;
+    box-shadow: inset 0 0 14px rgba(0, 0, 0, 0.45);
+}
+
+/* --- LED KIJELZŐ --- */
+#kijelzo {
+    background: linear-gradient(180deg, #07140a 0%, #0d2412 100%);
+    color: #39ff7a;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.35rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border: 2px solid #1e3f27;
+    border-radius: 10px;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow:
+        inset 0 0 12px rgba(0, 0, 0, 0.85),
+        0 0 12px rgba(57, 255, 122, 0.14);
+}
+
+/* --- KÁVÉVÁLASZTÓ GOMBOK --- */
+#automata button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(246, 213, 168, 0.28);
+    background: linear-gradient(180deg, #4b382f 0%, #32241e 100%);
+    color: #fff5e8;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 3px 0 #1f1510, 0 5px 10px rgba(0, 0, 0, 0.25);
+    transition: transform 0.12s ease, background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#automata button:hover {
+    background: linear-gradient(180deg, #62493d 0%, #423027 100%);
+    border-color: #eab676;
+    box-shadow: 0 3px 0 #1f1510, 0 0 12px rgba(234, 182, 118, 0.25);
+}
+
+#automata button:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 #1f1510;
+}
+
+/* --- ALSÓ KEZELŐSOR: BEDOBÓNYÍLÁS + BÖGRE REKESZ + VISSZAJÁRÓ --- */
+#bedobo-rekesz {
+    width: 48px;
+    height: 48px;
+    align-self: flex-end;
+    border-radius: 10px;
+    border: 2px solid #c89b6e;
+    background-color: #241812;
+    background-image: url('../img/coin_slot.jpg');
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.75);
+    transition: transform 0.15s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#bedobo-rekesz:hover {
+    border-color: #ffd166;
+    box-shadow: 0 0 12px rgba(255, 209, 102, 0.4);
+    transform: scale(1.04);
+}
+
+#kave-rekesz {
+    width: 100%;
+    min-height: 155px;
+    border-radius: 14px;
+    border: 3px solid #23150d;
+    background: radial-gradient(circle at 50% 35%, #3d2c24 0%, #19110d 100%);
+    box-shadow: inset 0 6px 18px rgba(0, 0, 0, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+}
+
+.coffee-loader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Bögre a kávé belül töltődik */
+.cup {
+    position: relative;
+    width: 74px;
+    height: 88px;
+    border-radius: 6px 6px 24px 24px;
+    border: 4px solid #fff8f0;    
+    background: rgb(153, 153, 153);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.5);
+}
+
+.cup::after {
+    content: '';
+    position: absolute;
+    top: 10px;
+    right: -18px;
+    width: 14px;
+    height: 42px;
+    border: 4px solid #fff8f0;
+    border-left: none;
+    border-radius: 0 14px 14px 0;
+}
+
+.coffee-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 0 0 20px 20px;
+    overflow: hidden;
+}
+
+.coffee-empty {
+    position: absolute;
+    inset: 0;
+    background: transparent;
+}
+
+.coffee-liquid {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0%;
+    background: linear-gradient(-180deg, #8b5a2b 0%, #4b2812 100%);
+    box-shadow: inset 0 4px 6px rgba(255, 215, 165, 0.35);
+    animation: fillCup 2s ease-in-out forwards;
+}
+
+@keyframes fillCup {
+    0% {
+        height: 0%;
+    }
+    50% {
+        height: 55%;
+    }
+    100% {
+        height: 100%;
+    }
+}
+
+#visszajaro-rekesz {
+    align-self: flex-end;
+    min-width: 105px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 2px solid #23150d;
+    background: linear-gradient(180deg, #3a2b24 0%, #221814 100%);
+    color: #f6d5a8;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.7);
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.12s ease;
+}
+
+#visszajaro-rekesz:hover {
+    border-color: #eab676;
+    background: linear-gradient(180deg, #4b382f 0%, #2e201a 100%);
+}
+
+#visszajaro-rekesz:active {
+    transform: translateY(1px);
+}
+
+/* --- PÉNZTÁRCA --- */
+#penztarca {
+    width: 210px;
+    border-radius: 18px;
+    border: 2px solid #e6be8a;
+    padding: 18px 16px;
+    background: linear-gradient(165deg, #e5be90 0%, #c79863 100%);
+    color: #24150c;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+#penztarca h3 {
+    font-size: 1.15rem;
+    color: #24150c;
+}
+
+#penztarca-ertek {
+    font-size: 1.25rem;
+    font-weight: bold;
+    background: rgba(36, 21, 12, 0.12);
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(36, 21, 12, 0.25);
+}
+
+.erme-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    justify-items: center;
+    margin-top: 4px;
+}
+
+.erme {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #fff0a8 0%, #f5c431 55%, #b8820b 100%);
+    border: 2px dashed #8a5d00;
+    color: #2d1b00;
+    font-weight: bold;
+    font-size: 0.9rem;
+    cursor: grab;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3), inset 0 1px 2px rgba(255, 255, 255, 0.7);
+    user-select: none;
+    transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.erme:hover {
+    transform: translateY(-2px) scale(1.06);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4), 0 0 10px rgba(255, 215, 0, 0.45);
+}
+
+.erme:active {
+    cursor: grabbing;
+    transform: scale(0.96);
+}

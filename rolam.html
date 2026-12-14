@@ -4,45 +4,109 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Szabó Dávid Honlapja | Prooktatás Feladatokra</title>
+    <title>Rólam | Szabó Dávid Honlapja</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
     <div class="container">
-    <header id="header" class="header">
-        <h1>Szabó Dávid Honlapja</h1>
-    </header>
-    <nav class="navbar">
-        <ul>
-            <li><a href="index.html">Kezdőlap</a></li>
-            <li><a href="rolam.html">Rólam</a></li>
-            <li class="nav-right"><a href="szabo-david-haziprojekt/index.html">Saját Projekt</a></li>
-        </ul>
-    </nav>
-    <main>
-        <div class="main-container-profile">
-        <section class="profile">
-            <h2>Rólam</h2>
-            <img src="img/profile-img.jpeg" alt="Rólam kép" class="profile-img">
+        <header id="header" class="header">
+            <h1>Szabó Dávid Honlapja</h1>
+        </header>
+         <nav class="navbar" aria-label="Fő navigáció">
+            <button type="button" class="menu-toggle" aria-label="Menü megnyitása" aria-expanded="false"
+                aria-controls="nav-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <ul id="nav-menu">
+                <li><a href="index.html">Kezdőlap</a></li>
+                <li><a href="rolam.html">Rólam</a></li>
+                <li><a href="prooktatas/prooktatas.html">Projektjeim</a></li>
+                <li class="nav-right"><a href="cv.html">Önéletrajz</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <div class="main-container-profile">
+                <section class="profile">
+                    <h2>Rólam</h2>
+
+                    <div class="profile-content">
+                        <img src="img/profile-img.jpeg" alt="Szabó Dávid profilképe" class="profile-img">
+
+                        <p>
+                            Szabó Dávid vagyok, egy lelkes webfejlesztő és programozó, aki szenvedélyesen szereti a
+                            technológiát és a kreatív megoldásokat.
+                        </p>
+
+                        <p>
+                            Már fiatal korom óta érdekel a számítástechnika világa, és azóta is folyamatosan tanulok és
+                            fejlődök ezen a területen. Az iskolában is én csináltam a suli weboldalát. 2026-ban a
+                            <a href="https://www.prooktatas.hu" class="inline-link" target="_blank" rel="noopener noreferrer">Prooktatás</a>
+                            webfejlesztő tanfolyamán tovább fejlesztettem a képességeimet. Számos projektben vettem
+                            részt, amelyek során különböző programozási nyelveket és technológiákat használtam.
+                        </p>
+
+                        <p>
+                            Célom, hogy olyan innovatív és hatékony megoldásokat hozzak létre, amelyek segítenek
+                            másoknak a mindennapi életben.
+                        </p>
+
+                        <p>
+                            Az egyik legfontosabb érték számomra a folyamatos tanulás és fejlődés. Mindig nyitott vagyok
+                            új kihívásokra és lehetőségekre, amelyek segítenek bővíteni a tudásomat és
+                            tapasztalataimat.
+                        </p>
+                    </div>
+                    <div class="contact">
+    <h2>Kapcsolat</h2>
+
+    <div class="contact-grid">
+        <div class="contact-details">
+            <h3>Közvetlen elérhetőség</h3>
             <p>
-                Szabó Dávid vagyok, egy lelkes webfejlesztő és programozó, aki szenvedélyesen szereti a technológiát és a kreatív megoldásokat. Már fiatal korom óta érdekel a számítástechnika világa, és azóta is folyamatosan tanulok és fejlődök ezen a területen. Az elmúlt években számos projektben vettem részt, amelyek során különböző programozási nyelveket és technológiákat használtam. Célom, hogy olyan innovatív és hatékony megoldásokat hozzak létre, amelyek segítenek másoknak a mindennapi életben.
+                <strong>Email:</strong>
+                <a href="mailto:szabo.david.zol@gmail.com" class="inline-link">szabo.david.zol@gmail.com</a>
             </p>
             <p>
-                Az egyik legfontosabb érték számomra a folyamatos tanulás és fejlődés. Mindig nyitott vagyok új kihívásokra és lehetőségekre, amelyek segítenek bővíteni a tudásomat és tapasztalataimat. Emellett fontosnak tartom a csapatmunkát és a jó kommunikációt, hiszen ezek elengedhetetlenek a sikeres projektek megvalósításához.
+                <strong>Telefon:</strong>
+                <span id="phone"></span>
             </p>
-                        
-        </section>
+            <p class="contact-note">
+                Írj bátran projektötletekkel, együttműködéssel vagy bármilyen kérdéssel kapcsolatban.
+            </p>
         </div>
-    </main>
-    
+
+        <form action="https://formspree.io/f/mljngkyr" method="POST" class="contact-form">
+            <h4>Üzenetküldés</h4>
+            <label for="name">Név:</label>
+            <input type="text" id="name" name="name" placeholder="Teljes neved" required>
+
+            <label for="email">Email cím:</label>
+            <input type="email" id="email" name="email" placeholder="pelda@email.hu" required>
+
+            <label for="message">Üzenet:</label>
+            <textarea id="message" name="message" placeholder="Írd le, miben segíthetek..." required></textarea>
+
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+            <button type="submit" class="contact-button" onclick="return validateForm()">Küldés</button>
+        </form>
     </div>
+</div>
+                </section>
+            </div>
+        </main>
+    </div>
+
     <footer>
         <p>&copy; 2026 Szabó Dávid. Minden jog fenntartva.</p>
-        <a href="#header"><img src="img/up.png" alt="fel gomb" class="up-img"></a>
-    
+        <a href="#header" aria-label="Ugrás az oldal tetejére"><img src="img/up.png" alt="Fel gomb" class="up-img"></a>
     </footer>
-
 </body>
 
 </html>
