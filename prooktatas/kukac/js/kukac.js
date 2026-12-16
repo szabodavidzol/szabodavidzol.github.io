@@ -104,7 +104,7 @@ document.addEventListener("keydown", (event) => {
 
 //háttérzene lejátszása
 function playBackgroundMusic() { 
-    audio.volume = 0.1; // Hangerő beállítása (0.0 - 1.0)
+    audio.volume = 0.1; 
     audio.play();
     audio.loop = true;
 }
@@ -116,7 +116,7 @@ document.getElementById("pauseButton").addEventListener("click", pauseBackground
 //effekt lejátszása alma felvételekor
 function playEffect() {
     const effectAudio = new Audio('./audio/bite.mp3');
-    effectAudio.volume = 0.2; // Hangerő beállítása (0.0 - 1.0)
+    effectAudio.volume = 0.2; 
     effectAudio.play();
 }
 
