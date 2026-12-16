@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');       
+        html{
+            background-color: #000;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            margin-left: 30%;
+            margin-top: 50px;
+        }
+        h2 {
+            color: #fff;
+            text-shadow: 2px 2px 4px #2bff00;
+            margin-left: 120px;
+            font-family: "Press Start 2P", sans-serif;
+        }
+        #negyzet {
+            width: 25px;
+            height: 25px;
+            background-color: #187224;
+            border: 1px solid darkgray;            
+            position: absolute; 
+            left: 50px;
+            top: 50px;
+            z-index: 5;
+        }
+        .game-field {
+            width: 500px;
+            height: 500px;
+            border: 1px inset darkgray;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .alma {
+            width: 25px;
+            height: 25px;
+            background-color: rgb(255, 0, 0);
+            border: 1px solid darkgray;
+            position: absolute;            
+            z-index: 10;
+        }
+        
+        .vertical-line {
+            position: absolute;
+            width: 1px;
+            height: 100%;
+            background-color: darkgray;            
+        }
+        .horizontal-line {
+            position: absolute;
+            width: 100%;
+            height: 1px;
+            background-color: darkgray;
+        }
+        .kukac-segment {
+            width: 25px;
+            height: 25px;
+            background-color: rgb(50, 168, 66);
+            border: 1px solid darkgray;            
+            position: absolute; 
+        }
+        #display {
+            display: flex;
+            flex-direction: row;
+            margin-left: 20px;
+        }
+        #kijelzo {
+            margin-left: 20px;
+            margin-top: 20px;
+            color: #fff;
+            font-family: "Press Start 2P", sans-serif;
+            border: 1px outset darkgray;                        
+            border-radius: 5px;
+            padding: 10px;
+            width: 200px;
+        }
+        #score {
+            font-size: 14px;
+            color: #fff;
+            text-shadow: 2px 2px 4px #2bff00;
+            font-family: "Press Start 2P", sans-serif;
+        }
+        #highscore {
+            font-size: 14px;
+            color: #fff;
+            text-shadow: 2px 2px 4px #2bff00;
+            font-family: "Press Start 2P", sans-serif;
+        }
+       #media {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            display: flex;
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+        #media button {
+            background-color: #2bff00;
+            color: #ffffff;
+            border: none;
+            padding: 5px 10px;
+            margin-right: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        #media button:hover {
+            background-color: #13bd00;
+        }

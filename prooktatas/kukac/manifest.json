@@ -1,0 +1,14 @@
+{
+    "name": "Kukac",
+    "version": "1.0",
+    "description": "Egy kukac játék.",
+    "start_url": "./index.html",
+    "display": "fullscreen",
+    "background_color": "#ffffff",
+    "theme_color": "#2bff00",    
+    "icons": {
+        "src": "./img/snake.png",
+        "sizes": "512x512",
+        "type": "image/png"
+    }
+}

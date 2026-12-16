@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="img/snake.png" type="image/png">
+    <link rel="shortcut icon" href="img/snake.png" type="image/png">
+    <meta name="theme-color" content="#2bff00">
+    <title>Kukac</title>
+</head>
+
+<body>
+    <h2>Kukac játék</h2>
+    <div id="media">
+    <button id="playButton">▶</button>
+    <button id="pauseButton">⏸</button>
+    </div>
+    <div id="jatekter" class="game-field">
+        <div id="negyzet"></div>
+    </div>
+    <div id="display">
+        <div id="kijelzo">
+            <div id="score">Pontszám: 0</div>
+        </div>
+        <div id="kijelzo">
+            <div id="highscore">Legjobb pontszám: 0</div>
+        </div>
+    </div>
+    <audio id="hang" src="audio/snake.mp3"></audio>
+    <script src="js/kukac.js" type="module"></script>
+</body>
+
+</html>

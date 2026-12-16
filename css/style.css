@@ -193,6 +193,10 @@ a {
 /* --- NAVIGÁCIÓ ÉS HAMBURGER MENÜ --- */
 nav {
     background-color: var(--bg-nav);
+    background-image: url('../img/nav.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
     margin-bottom: 20px;
     border: 2px outset var(--pink-border);
     font-family: 'xirod', Arial, sans-serif;
